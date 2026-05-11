@@ -1509,7 +1509,7 @@
 
 import React, { useState, useRef, useEffect } from "react";
 
-const API = "http://127.0.0.1:5000/api";
+const API = "http://152.53.152.204:5000/api";
 // const API = "http://192.168.1.25:5001/api";
 
 const EXAMPLES = [
